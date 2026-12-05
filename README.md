@@ -4,7 +4,7 @@
 ![Genre: Pixel runner](https://img.shields.io/badge/GENRE-Pixel%20runner-81eeef?style=for-the-badge&labelColor=24223b)
 [![Research stages: 8](https://img.shields.io/badge/RESEARCH%20STAGES-8-b9a1df?style=for-the-badge&labelColor=24223b)](PROJECT.md)
 
-[![The pixel avatar says “Hay!” while jogging along the ribbon track under a striped moon. Click to play Research Runner.](docs/assets/gameplay.gif)](https://a-lamloum.github.io/research-runner/)
+[![The avatar stands and waves “Hey!”, runs across the track, jumps one stack of papers, and exits right before returning from the left. Click to play Research Runner.](docs/assets/gameplay.gif)](https://a-lamloum.github.io/research-runner/)
 
 Give your project a working title and take it from the supervisor search to manuscript submission. Jump stacks of papers with Space or ↑. Hold ↓ to duck incoming messages. On a touchscreen, tap to jump or swipe down to duck. Escape pauses or resumes. Each completed paper adds one submission to your score.
 
