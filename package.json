@@ -1,0 +1,1 @@
+{"name":"research-runner","private":true,"type":"module","scripts":{"test":"node tests/engine.mjs"}}
